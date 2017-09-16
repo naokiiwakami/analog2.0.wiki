@@ -5,7 +5,7 @@ VCF モジュールの製作方法を解説します
 * [vcf_sch.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_sch.pdf) 回路図
 * [vcf_brd.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_brd.pdf) プリント基板パタン
 * [vcf_brd_cmp.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_brd_cmp.pdf) プリント基板部品面
-* [Analog2.0 説明書 vol.8 VCF の製作](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_doc.pdf)
+* [Analog2.0 説明書 vol.9 VCF の製作](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_doc.pdf)
 
 ### 回路図
 ![vcf_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_sch.png)
