@@ -16,4 +16,4 @@
 ![panel](https://github.com/naokiiwakami/analog2.0/blob/master/02_panel/panel_s.png)
 
 こんな風にモジュールをパネルに取り付けてゆきます
-![implementation](https://github.com/naokiiwakami/analog2.0/blob/master/01_overview/wiring1_s.jpg)
+![implementation](https://github.com/naokiiwakami/analog2.0/blob/master/01_overview/wiring1.jpg)
