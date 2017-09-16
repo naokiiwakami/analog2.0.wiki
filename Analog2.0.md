@@ -11,7 +11,7 @@ Analog2.0 は、はじめての人でも作りやすいように設計された�
 
 このサイトでは、Analog2.0 の製作をサポートする情報を提供しています。
 
-![overview](https://github.com/naokiiwakami/analog2.0/blob/master/01_overview/01_overview_doc_v1_0.pdf)
+https://github.com/naokiiwakami/analog2.0/blob/master/01_overview/01_overview_doc_v1_0.pdf
 
 
 
