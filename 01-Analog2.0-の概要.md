@@ -11,4 +11,9 @@
 このサイトでは構成を固定しているのは、以下の理由からです。
 * 同じモジュールが二度出てこないように最小限の構成にしている
 * 以下のようなパネルを使うことを前提に説明書ができている
+
+こんなパネルを土台にして
 ![panel](https://github.com/naokiiwakami/analog2.0/blob/master/02_panel/panel_s.png)
+
+こんな風にモジュールをパネルに取り付けてゆきます
+![implementation](https://github.com/naokiiwakami/analog2.0/blob/master/01_overview/wiring1_s.jpg)
