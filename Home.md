@@ -9,6 +9,12 @@ Analog2.0 は、はじめての人でも作りやすいように設計された�
 
 でもパッチするともっとおもしろいです。
 
-このサイトでは、Analog2.0 の製作をサポートする情報を提供しています。
-
 ![analog2.0](https://github.com/naokiiwakami/analog2.0/blob/master/doc/analog20_m.jpg)
+
+# このサイトについて
+
+このサイトでは、Analog2.0 の製作をサポートする情報を提供しています。
+ここは、プロジェクト Wiki のトップページです。このページを起点にして各モジュールの Wiki ページにアクセスできます。
+製作に使うファイルは、GitHub 上で公開しています。リポジトリのトップページは
+https://github.com/naokiiwakami/analog2.0
+です。
