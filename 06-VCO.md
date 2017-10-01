@@ -10,3 +10,8 @@ vcoモジュールの製作方法を解説します
 
 ### 回路図
 ![vco_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/06_vco/vco_sch.png)
+
+### 初版からの変更点
+* トランジスタ
+    * 2SC1815 -> 2N3904
+    * 2SA1015 -> 2N3906
