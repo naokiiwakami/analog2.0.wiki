@@ -10,3 +10,8 @@ VCF モジュールの製作方法を解説します
 
 ### 回路図
 ![vcf_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_sch.png)
+
+### 初版からの変更点
+* トランジスタ
+    * 2SC1815 -> 2N3904
+* [回路の変更あり](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/doc/vcf_change.md)
