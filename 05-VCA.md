@@ -10,3 +10,7 @@ VCAモジュールの製作方法を解説します
 
 ### 回路図
 ![vca_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/05_vca/vca_sch.png)
+
+### 初版からの変更点
+* トランジスタ
+    * 2SC1815 -> 2N3904
