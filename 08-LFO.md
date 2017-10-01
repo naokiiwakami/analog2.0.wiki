@@ -10,3 +10,9 @@ LFO モジュールの製作方法を解説します
 
 ### 回路図
 ![lfo_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/08_lfo/lfo_sch.png)
+
+### 初版からの変更点
+* トランジスタ
+    * 2SC1815 -> 2N3904
+    * 2SA1015 -> 2N3906
+* [回路の変更あり](https://github.com/naokiiwakami/analog2.0/blob/master/08_lfo/doc/lfo_change.md)
