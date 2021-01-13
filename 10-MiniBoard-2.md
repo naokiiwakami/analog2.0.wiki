@@ -6,7 +6,7 @@ MiniBoard 2 の製作方法を解説します。
 * [miniboard_brd.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/miniboard_brd.pdf) プリント基板パタン
 * [miniboard_brd_cmp.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/miniboard_brd_cmp.pdf) プリント基板部品面
 * [パーツリスト](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/miniboard_parts_list.md)
-* [miniboard_20170928.zip](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/firmware/releases/miniboard_20170928.zip) ファームウェア
+* [miniboard_20170928.zip](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/firmware/releases/miniboard_20210113.zip) ファームウェア
 * [ファームウェアのプロセッサへの書き込みについて](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/doc/Firmware.md)
 * [Analog2.0 説明書 vol.10 MiniBoard の製作](https://github.com/naokiiwakami/analog2.0/blob/master/10_miniboard/miniboard_doc.pdf)
 
